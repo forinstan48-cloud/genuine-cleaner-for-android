@@ -1,0 +1,6 @@
+{
+  "name": "CoreTune",
+  "description": "Shizuku-powered Android system tune-up, background & wake-lock guard, and safe OEM debloater.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

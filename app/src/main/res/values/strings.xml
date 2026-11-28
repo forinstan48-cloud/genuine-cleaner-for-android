@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">CoreTune</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_tune_up">Tune-Up</string>
+    <string name="nav_app_guard">App Guard</string>
+    <string name="nav_debloat">Debloat</string>
+    <string name="shizuku_status_connected_root">Shizuku Active (Root UID 0)</string>
+    <string name="shizuku_status_connected_shell">Shizuku Active (ADB UID 2000)</string>
+    <string name="shizuku_status_permission_needed">Shizuku Permission Required</string>
+    <string name="shizuku_status_disconnected">Shizuku Not Connected</string>
+    <string name="shizuku_status_not_installed">Shizuku App Not Installed</string>
+    <string name="action_grant_permission">Grant Shizuku</string>
+    <string name="action_open_shizuku">Open Shizuku</string>
+    <string name="action_refresh">Refresh</string>
+</resources>
